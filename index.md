@@ -1,4 +1,4 @@
-# Privacy Policy
+# Velox Ledger Privacy Policy
 
 Effective Date: 7 December 2026
 
@@ -34,13 +34,13 @@ puherun@gmail.com
 
 ---
 
-# Qing Ledger 隐私政策
+# 迅簿（Velox Ledger）隐私政策
 
 生效日期：2026 年 12 月 7 日
 
 ## 1. 概述
 
-Qing Ledger 是一款用于个人收入、支出记录及财务管理的记账应用。我们重视并尊重用户的个人隐私。
+迅簿是一款用于个人收入、支出记录及财务管理的记账应用。我们重视并尊重用户的个人隐私。
 
 ## 2. 数据收集
 
