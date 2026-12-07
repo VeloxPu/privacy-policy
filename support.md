@@ -1,6 +1,6 @@
-# Qing Ledger — Support
+# Velox Ledger — Support
 
-Welcome to Qing Ledger, a simple and privacy-focused personal expense tracker.
+Welcome to Velox Ledger, a simple and privacy-focused personal expense tracker.
 
 ## Technical Support
 
@@ -12,9 +12,9 @@ When reporting an issue, please include your iPhone model, iOS version and a des
 
 ---
 
-# Qing Ledger — 技术支持
+# 迅簿 — 技术支持
 
-欢迎使用 Qing Ledger，一款简洁且注重隐私的个人记账应用。
+欢迎使用迅簿，一款简洁且注重隐私的个人记账应用。
 
 ## 联系开发者
 
